@@ -1,10 +1,5 @@
 > [!IMPORTANT]
-> Note Vendetta has been discontinued. Please use [Revenge](https://github.com/revenge-mod/revenge).
-
-> [!CAUTION]
-> currently in rework
-
-# Revenge/Kettu
+> Note Vendetta/Kettu/Rain has been discontinued. Please use [Valenced](https://valenced.app/).Revenge/Kettu
 Based off Cosmicka and improved.
 
 * [Normal](https://raw.githubusercontent.com/AsterionXeity/Aetheris/refs/heads/main/Aetherion-Vendetta2.0.json)
