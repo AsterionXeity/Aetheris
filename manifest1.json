@@ -1,0 +1,22 @@
+{
+	"format": 1,
+	"id": "com.example.aetheris-theme",
+	"name": "Aetheris Theme",
+	"description": "A Comfy Dark Purple Theme",
+	"author": "AsterionVT",
+	"version": "1.0.0",
+	"dependencies": {
+		"valenced.api": {
+			"version": ">=1 <2"
+		},
+		"discord": {
+			"version": "*"
+		},
+		"valenced.api.themes": {
+			"version": "*"
+		}
+	},
+	"dist": {
+		"script": "index.js"
+	}
+}
